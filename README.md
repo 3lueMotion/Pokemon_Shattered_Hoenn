@@ -1,0 +1,19 @@
+﻿# POKEMON SHATTERED HOENN
+
+Projektordner:
+F:\POKEMON_SHATTERED_HOENN
+
+Dokumentation:
+01_DOCUMENTATION
+
+Entwicklung:
+02_DEVELOPMENT
+
+Assets:
+03_ASSETS
+
+Prompts:
+04_PROMPTS
+
+Projektverwaltung:
+00_PROJECT_MANAGEMENT
