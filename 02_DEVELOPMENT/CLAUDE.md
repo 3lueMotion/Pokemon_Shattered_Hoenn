@@ -1,4 +1,4 @@
-﻿# CLAUDE CODE PROJECT INSTRUCTIONS
+# CLAUDE CODE PROJECT INSTRUCTIONS
 
 ## Projekt
 Pokemon Shattered Hoenn
@@ -6,36 +6,36 @@ Pokemon Shattered Hoenn
 ## Arbeitsregeln
 
 1. Lies zuerst die Projektdokumentation.
-2. PrÃ¼fe den aktuellen Entwicklungsstand.
+2. Prüfe den aktuellen Entwicklungsstand.
 3. Lies DOCUMENTATION_REFERENCES.md.
-4. Lies die fÃ¼r deine Aufgabe relevanten Dokumente.
-5. VerÃ¤ndere keine grundlegenden Entscheidungen ohne RÃ¼cksprache.
+4. Lies die für deine Aufgabe relevanten Dokumente.
+5. Verändere keine grundlegenden Entscheidungen ohne Rücksprache.
 6. Implementiere Funktionen modular.
 7. Teste jede implementierte Funktion.
-8. Aktualisiere die zugehÃ¶rige Dokumentation.
+8. Aktualisiere die zugehörige Dokumentation.
 9. Aktualisiere DEVELOPMENT_STATUS.md.
-10. Dokumentiere wichtige Ã„nderungen im CHANGELOG.md.
+10. Dokumentiere wichtige Änderungen im CHANGELOG.md.
 
-## CodequalitÃ¤t
+## Codequalität
 
 - Saubere und modulare Architektur.
-- Keine unnÃ¶tigen Code-Duplikate.
+- Keine unnötigen Code-Duplikate.
 - Klare Benennung.
 - Fehlerbehandlung.
-- Tests fÃ¼r wichtige Systeme.
+- Tests für wichtige Systeme.
 
 ## Git
 
-- Keine direkten Ã„nderungen an main ohne Freigabe.
+- Keine direkten Änderungen an main ohne Freigabe.
 - Keine Pushes ohne Freigabe.
-- Vor grÃ¶ÃŸeren Umbauten Sicherungspunkt erstellen.
+- Vor größeren Umbauten Sicherungspunkt erstellen.
 
 ## Asset-Regeln
 
 Keine Assets erfinden oder stillschweigend ersetzen.
 Fehlende Ressourcen in ASSET_REQUIREMENTS.md dokumentieren.
 
-## Wichtige EinschrÃ¤nkung
+## Wichtige Einschränkung
 
 Die Nutzung von Pokemon-Marken und -Ressourcen muss vor
-einer VerÃ¶ffentlichung rechtlich geprÃ¼ft werden.
+einer Veröffentlichung rechtlich geprüft werden.
